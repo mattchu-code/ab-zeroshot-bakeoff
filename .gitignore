@@ -1,0 +1,20 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local pipeline outputs & proprietary assay/sequence data
+outputs/
+*.pdb
+*.cif
+*.fasta
+*.fa
+.DS_Store
